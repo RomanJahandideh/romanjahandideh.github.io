@@ -1,0 +1,34 @@
+Live fetch failed (network disabled for offline reproduction), using verified fallback copy of the same record.
+Corridor: Creekside Park J1
+Site center at 101.1m from apex along the sightline axis
+
+=== RQ1: naive flat cap vs. precise per-floor trim ===
+Flat-cap baseline:    10 floors,  18360.0 m2 total GFA
+Precise per-floor:    18 floors,  25607.5 m2 total GFA
+GFA recovered by precise trimming vs. the flat-cap baseline: +39.5%
+
+=== RQ2: footprint rotation vs. surviving GFA (fixed area, fixed center) ===
+angle(deg, 0=long axis along sightline) | floors | GFA(m2) | vs 0deg
+                                  0 |     18 | 25607.5 | 
+                                 15 |     18 | 25612.5 | +0.0%
+                                 30 |     18 | 25612.0 | +0.0%
+                                 45 |     18 | 25611.0 | +0.0%
+                                 60 |     18 | 25610.6 | +0.0%
+                                 75 |     17 | 25610.5 | +0.0%
+                                 90 |     17 | 25612.4 | +0.0%
+
+GFA spread across all 7 orientations: 0.02% (essentially flat), but floor count varies a lot: 18 floors at the narrowest, 17 at the widest.
+
+=== Why RQ2 is flat: theoretical vs. discrete volume ===
+Theoretical continuous volume (area x avg ceiling height at centroid): 121376.2 m3
+  angle=  0 deg: discrete volume   89626.2 m3 (73.8% of theoretical)
+  angle= 15 deg: discrete volume   89643.9 m3 (73.9% of theoretical)
+  angle= 30 deg: discrete volume   89642.1 m3 (73.9% of theoretical)
+  angle= 45 deg: discrete volume   89638.5 m3 (73.9% of theoretical)
+  angle= 60 deg: discrete volume   89637.2 m3 (73.9% of theoretical)
+  angle= 75 deg: discrete volume   89636.8 m3 (73.9% of theoretical)
+  angle= 90 deg: discrete volume   89643.6 m3 (73.9% of theoretical)
+Consistent ratio across every orientation confirms rotation-invariance of total
+volume under a linear ceiling is a real property of this geometry, not a fluke.
+Practical implication: orientation is a free design variable for controlling floor
+count / massing silhouette under this constraint, without a GFA penalty either way.

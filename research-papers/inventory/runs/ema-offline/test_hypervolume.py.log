@@ -1,0 +1,8 @@
+PASS: exact_hypervolume_2d: single point == x*y
+PASS: exact_hypervolume_2d: two-point union == 0.45
+PASS: exact_hypervolume_2d: a dominated point adds nothing
+PASS: monte_carlo_hypervolume converges to the exact 2D value (0.4502 vs 0.45)
+PASS: adding a dominating point increases HV
+PASS: point at (1,1) covers the full unit square
+
+6 passed, 0 failed

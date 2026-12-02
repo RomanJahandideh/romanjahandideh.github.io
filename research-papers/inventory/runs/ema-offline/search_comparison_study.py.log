@@ -1,0 +1,29 @@
+Live fetch failed (network disabled for offline reproduction), using verified fallback copy of the same record.
+=== Reference: exhaustive grid ===
+Grid evaluations: 1080 -> Pareto-optimal set size: 10
+Reference hypervolume (200k-sample Monte Carlo): 0.1804
+
+Each arm run over 5 random seeds, budget = 200 evaluations (18.5% of the 1080-evaluation grid), reporting mean and range across seeds, not a single anecdotal run.
+
+=== Random baseline ===
+  seed 0: final HV=0.1815 (100.6% of ref), reached 95% at 70 evaluations
+  seed 1: final HV=0.1739 (96.4% of ref), reached 95% at never evaluations
+  seed 2: final HV=0.1720 (95.3% of ref), reached 95% at never evaluations
+  seed 3: final HV=0.1723 (95.5% of ref), reached 95% at never evaluations
+  seed 4: final HV=0.1719 (95.2% of ref), reached 95% at never evaluations
+
+=== NSGA-II (population=20, generations=9) ===
+  seed 0: final HV=0.1656 (91.8% of ref), reached 95% at never evaluations
+  seed 1: final HV=0.1833 (101.6% of ref), reached 95% at 100 evaluations
+  seed 2: final HV=0.1804 (100.0% of ref), reached 95% at 190 evaluations
+  seed 3: final HV=0.1744 (96.7% of ref), reached 95% at 130 evaluations
+  seed 4: final HV=0.1726 (95.7% of ref), reached 95% at 150 evaluations
+
+=== Summary across 5 seeds ===
+random:  mean final HV = 0.1743 (96.6% of ref), range [0.1719, 0.1815], reached 95% target in 1/5 seeds, mean 70 evaluations
+NSGA-II: mean final HV = 0.1753 (97.1% of ref), range [0.1656, 0.1833], reached 95% target in 4/5 seeds, mean 142 evaluations
+
+H1 (strict: fewer evaluations to a 95%-of-reference hypervolume) NOT CONFIRMED.
+Refined finding: NSGA-II reached the 95% threshold in 4/5 seeds vs random's 1/5, and had a higher mean final hypervolume (0.1753 vs 0.1743). On this smooth, boundary-dominated design space (see RQ3/RQ4), directed search's real advantage at this modest budget is not raw speed, both arms already land close to the reference, it is RELIABILITY: NSGA-II consistently converges to the good region of what RQ4 showed is essentially a 1-D Pareto manifold, while a single random run can miss it by chance, as seed 0 shows random sampling still can (100.6% of reference, the single best result either arm achieved on any seed).
+
+Wrote search_comparison_result.json

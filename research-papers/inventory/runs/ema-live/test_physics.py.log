@@ -1,0 +1,24 @@
+PASS: rotate_polygon preserves area
+PASS: rotate_polygon preserves centroid
+PASS: rotate_polygon(0deg) is identity
+PASS: equinox solar-noon altitude ~ 90-lat (40.12 vs 40.72)
+PASS: summer solstice solar-noon altitude ~ 90-lat+23.44 (64.02 vs 64.16)
+PASS: winter solstice solar-noon altitude ~ 90-lat-23.44 (17.22 vs 17.28)
+PASS: summer solstice sun is higher than winter solstice
+PASS: shadow length at 45deg altitude == height (20m)
+PASS: no shadow below horizon
+PASS: mass timber total = GFA x intensity exactly
+PASS: mass timber scores better than concrete
+PASS: compare_materials: concrete is 0% vs itself
+PASS: compare_materials: mass timber is negative % vs concrete (lower carbon)
+PASS: taller massing has higher slenderness
+PASS: taller massing scores worse on wind
+PASS: slenderness ratio matches height/sqrt(area) exactly
+PASS: downwash flagged above threshold
+PASS: downwash not flagged for squat massing
+PASS: pareto_front excludes the dominated point D
+PASS: pareto_front keeps A, B, C
+PASS: dominates() is correct on the hand-built A/D pair
+PASS: dominates() is false for equal points
+
+22 passed, 0 failed

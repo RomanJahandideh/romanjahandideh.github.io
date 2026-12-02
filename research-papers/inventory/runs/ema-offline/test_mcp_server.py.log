@@ -1,0 +1,13 @@
+Live fetch failed (network disabled for offline reproduction), using verified fallback copy of the same record.
+Tool 'not_a_real_tool' failed: 'Unknown tool: not_a_real_tool'
+PASS: server initializes over the real MCP protocol
+PASS: all four tools are advertised
+PASS: generate_massing returns a positive floor count
+PASS: generate_massing flags the view corridor as binding
+PASS: evaluate_design returns all four objectives
+PASS: evaluate_design objective scores are all in [0,1]
+PASS: compare_structural_materials covers all three materials
+PASS: mass timber is cheaper in carbon than concrete over the protocol round-trip
+PASS: unknown tool call comes back as a clean protocol error
+
+9 passed, 0 failed

@@ -1,0 +1,16 @@
+Live fetch failed (network disabled for offline reproduction), using verified fallback copy of the same record.
+PASS: front 0 is exactly {A,B,C} (indices 0,1,2)
+PASS: front 1 is exactly {D} (index 3)
+PASS: no third front
+PASS: crowding distance: boundary-on-x point (A, highest x) is inf
+PASS: crowding distance: boundary-on-y point (B, highest y) is inf
+PASS: crowding distance: interior point (C) is finite
+PASS: crowding distance: a 2-point front is all inf
+PASS: archive rejects a dominated candidate
+PASS: archive keeps two mutually non-dominated points
+PASS: archive evicts previously-kept points once dominated
+PASS: NSGA-II integration run produces a non-empty archive
+PASS: every archived point is genuinely non-dominated by every other
+PASS: mass_timber is the plurality material in the free-search archive ({'mass_timber': 4, 'steel': 2})
+
+13 passed, 0 failed

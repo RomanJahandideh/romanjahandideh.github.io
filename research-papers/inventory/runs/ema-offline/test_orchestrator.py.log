@@ -1,0 +1,10 @@
+PASS: study ran exactly one round
+PASS: Generator's proposed rotation reached evaluate_design
+PASS: evaluate_design result is real (has all four objectives)
+PASS: all four critic domains present
+PASS: Carbon Critic's mid-turn real tool call did not corrupt its final verdict
+PASS: Orchestrator's directive was captured
+PASS: Pareto front is non-empty
+PASS: Pareto front only contains real evaluated objective sets
+
+8 passed, 0 failed

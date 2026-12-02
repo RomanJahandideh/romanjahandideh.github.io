@@ -1,0 +1,35 @@
+{
+  "ref_evals": 1080,
+  "ref_hv": 0.180425,
+  "ref_pareto_size": 10,
+  "budget": 200,
+  "n_seeds": 5,
+  "rand_finals": [
+    0.18147,
+    0.173855,
+    0.171985,
+    0.172335,
+    0.17185
+  ],
+  "nsga_finals": [
+    0.16565,
+    0.18332,
+    0.18035,
+    0.17442,
+    0.172605
+  ],
+  "rand_evals_list": [
+    70,
+    null,
+    null,
+    null,
+    null
+  ],
+  "nsga_evals_list": [
+    null,
+    100,
+    190,
+    130,
+    150
+  ]
+}

@@ -1,0 +1,6 @@
+Controlled comparison: 200 geometries x 3 materials (600 total evaluations)
+mass_timber weakly dominates concrete AND steel at the SAME geometry: 200 / 200 (100.0%)
+
+H2 CONFIRMED: at matched geometry, material is never a genuine trade-off in this model, mass_timber weakly dominates the alternatives on every single one of 200 tested geometries.
+
+Wrote material_dominance_result.json

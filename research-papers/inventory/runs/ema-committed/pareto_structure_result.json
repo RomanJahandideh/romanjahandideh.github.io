@@ -1,0 +1,13 @@
+{
+  "constant_keys": [
+    "solar_score",
+    "carbon_score"
+  ],
+  "varying_keys": [
+    "wind_score",
+    "yield_score"
+  ],
+  "correlations": {
+    "wind_score__yield_score": -0.9999985801123312
+  }
+}

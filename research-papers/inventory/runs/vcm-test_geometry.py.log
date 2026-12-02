@@ -1,0 +1,43 @@
+Apex (local m): (0.0, 0.0)
+Far edge midpoint (local m): (195.32510796588974, 2013.4842348093434)
+Distance apex -> far edge midpoint: 2022.9 m
+
+distance_along_axis(apex) should be 0: 0.0
+distance_along_axis(far_mid) should be ~2022.9: 2022.9
+
+height_limit(apex) = 40.0 m (should equal BASE_ELEV_M)
+height_limit(far_mid) = 161.4 m (should be higher)
+Sloped ceiling sanity check: PASS
+
+Half-plane clip test: 40x40 square, x>=10 -> area (expect 1200): 1200.0
+Half-plane clip test: PASS
+
+Test footprint distance-along-axis range: 100.0 to 140.0
+
+floor | z(m) | ceiling min-dist(m) | footprint area (m2)
+    1 |  43.5 |     58.3 |   1200.0
+    2 |  47.0 |    116.7 |    700.0
+    3 |  50.5 |    175.0 |      0.0
+    4 |  54.0 |    233.3 |      0.0
+    5 |  57.5 |    291.7 |      0.0
+    6 |  61.0 |    350.0 |      0.0
+    7 |  64.5 |    408.3 |      0.0
+    8 |  68.0 |    466.7 |      0.0
+    9 |  71.5 |    525.0 |      0.0
+   10 |  75.0 |    583.3 |      0.0
+   11 |  78.5 |    641.7 |      0.0
+   12 |  82.0 |    700.0 |      0.0
+   13 |  85.5 |    758.3 |      0.0
+   14 |  89.0 |    816.7 |      0.0
+   15 |  92.5 |    875.0 |      0.0
+   16 |  96.0 |    933.3 |      0.0
+   17 |  99.5 |    991.7 |      0.0
+   18 | 103.0 |   1050.0 |      0.0
+   19 | 106.5 |   1108.3 |      0.0
+   20 | 110.0 |   1166.7 |      0.0
+
+Sanity checks:
+- Full footprint area (m2): 1200.0
+- Lowest floor area should equal full footprint area (nothing trimmed yet near the base): PASS
+- Areas should be non-increasing as floors get higher (monotonic trimming): PASS
+- Top floor should be smaller than the bottom floor (some trimming occurred): PASS

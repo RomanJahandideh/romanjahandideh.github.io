@@ -1,0 +1,18 @@
+Live fetch failed (network disabled for offline reproduction), using verified fallback copy of the same record.
+Reference Pareto-optimal set: 10 designs (from a 1080-point exhaustive grid)
+
+Objectives that are effectively CONSTANT across the Pareto-optimal set (std < 1e-06):
+  solar_score    = 0.8889 for every Pareto-optimal design
+  carbon_score   = 0.5000 for every Pareto-optimal design
+  -> the design variable(s) controlling solar_score, carbon_score already resolved to one dominant strategy (see material_dominance_study.py and the min-setback/min-floor-height result in search_comparison_study.py); there is no trade-off left to explore on this axis.
+
+Objectives that genuinely VARY across the Pareto-optimal set:
+  wind_score     : min=0.8163 max=0.8413 std=0.0079
+  yield_score    : min=0.4222 max=0.4889 std=0.0210
+
+Pairwise correlation among varying objectives (Pearson r):
+  r(wind_score, yield_score) = -1.000
+
+RQ4 finding: with material and (setback, floor_height) already resolved to a single dominant strategy across the whole Pareto-optimal set (see the constant objectives above), the entire remaining trade-off in this design space is 2-dimensional, governed by orientation alone, and expressed as the correlation(s) above.
+
+Wrote pareto_structure_result.json

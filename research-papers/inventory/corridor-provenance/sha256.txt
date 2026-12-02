@@ -1,0 +1,3 @@
+8240ecd361aafcbca884fa60983a486f7e9b3e29f669ec79f40fd64fcfb9ab9f *dataset-metadata.json
+4908b683309bf8771003f1b4f1577d751e296a6ec32a25add66d85cc65430357 *v1-default-query.json
+6412034ae8109e1e3c0f7d0ac8d85fa41cd918b7f7ee6ece1cdc955ace026bd9 *view-cones-current.geojson

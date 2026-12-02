@@ -1,0 +1,33 @@
+Corridor: Creekside Park J1
+Site center at 102.4m from apex along the sightline axis
+
+=== RQ1: naive flat cap vs. precise per-floor trim ===
+Flat-cap baseline:    10 floors,  18360.0 m2 total GFA
+Precise per-floor:    18 floors,  25933.7 m2 total GFA
+GFA recovered by precise trimming vs. the flat-cap baseline: +41.3%
+
+=== RQ2: footprint rotation vs. surviving GFA (fixed area, fixed center) ===
+angle(deg, 0=long axis along sightline) | floors | GFA(m2) | vs 0deg
+                                  0 |     18 | 25933.7 | 
+                                 15 |     18 | 25945.8 | +0.0%
+                                 30 |     18 | 25935.0 | +0.0%
+                                 45 |     19 | 25935.1 | +0.0%
+                                 60 |     18 | 25934.6 | +0.0%
+                                 75 |     18 | 25937.1 | +0.0%
+                                 90 |     17 | 25934.8 | +0.0%
+
+GFA spread across all 7 orientations: 0.05% (essentially flat), but floor count varies a lot: 19 floors at the narrowest, 17 at the widest.
+
+=== Why RQ2 is flat: theoretical vs. discrete volume ===
+Theoretical continuous volume (area x avg ceiling height at centroid): 122866.5 m3
+  angle=  0 deg: discrete volume   90768.1 m3 (73.9% of theoretical)
+  angle= 15 deg: discrete volume   90810.3 m3 (73.9% of theoretical)
+  angle= 30 deg: discrete volume   90772.5 m3 (73.9% of theoretical)
+  angle= 45 deg: discrete volume   90772.9 m3 (73.9% of theoretical)
+  angle= 60 deg: discrete volume   90770.9 m3 (73.9% of theoretical)
+  angle= 75 deg: discrete volume   90779.9 m3 (73.9% of theoretical)
+  angle= 90 deg: discrete volume   90771.7 m3 (73.9% of theoretical)
+Consistent ratio across every orientation confirms rotation-invariance of total
+volume under a linear ceiling is a real property of this geometry, not a fluke.
+Practical implication: orientation is a free design variable for controlling floor
+count / massing silhouette under this constraint, without a GFA penalty either way.

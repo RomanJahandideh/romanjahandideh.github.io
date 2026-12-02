@@ -1,0 +1,31 @@
+View corridor: Creekside Park J1 - View of Lions from Creekside Park
+Apex (local m): (0.0, 0.0)
+Axis direction: (-0.279, 0.96)
+Corridor length (apex to far edge): 2047.8 m
+
+Site area: 2400.0 m2
+Zoning setback footprint area: 1836.0 m2
+
+floor | top elev(m) | footprint area(m2) | status
+    1 |      43.5 |           1836.0 | full
+    2 |      47.0 |           1836.0 | full
+    3 |      50.5 |           1836.0 | full
+    4 |      54.0 |           1836.0 | full
+    5 |      57.5 |           1836.0 | full
+    6 |      61.0 |           1836.0 | full
+    7 |      64.5 |           1836.0 | full
+    8 |      68.0 |           1836.0 | full
+    9 |      71.5 |           1836.0 | full
+   10 |      75.0 |           1836.0 | full
+   11 |      78.5 |           1781.2 | trimmed
+   12 |      82.0 |           1543.2 | trimmed
+   13 |      85.5 |           1305.2 | trimmed
+   14 |      89.0 |           1067.2 | trimmed
+   15 |      92.5 |            829.2 | trimmed
+   16 |      96.0 |            591.2 | trimmed
+   17 |      99.5 |            353.2 | trimmed
+   18 |     103.0 |            115.2 | trimmed
+   19 |     106.5 |              0.0 | excluded
+
+Wrote vancouver_viewcone_massing.3dm with 18 buildable floors under the view corridor.
+Unconstrained zoning height would have allowed 45 candidate floors; the view corridor is the binding constraint at 18 floors in this example.

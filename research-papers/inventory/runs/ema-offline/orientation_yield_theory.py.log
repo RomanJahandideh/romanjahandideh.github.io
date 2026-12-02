@@ -1,0 +1,26 @@
+Live fetch failed (network disabled for offline reproduction), using verified fallback copy of the same record.
+theta | predicted floors | actual floors | error
+    0 |               18 |            18 | +0
+    5 |               18 |            18 | +0
+   10 |               18 |            18 | +0
+   15 |               18 |            18 | +0
+   20 |               18 |            18 | +0
+   25 |               18 |            18 | +0
+   30 |               19 |            18 | -1
+   35 |               19 |            18 | -1
+   40 |               18 |            18 | +0
+   45 |               18 |            18 | +0
+   50 |               18 |            18 | +0
+   55 |               18 |            18 | +0
+   60 |               18 |            18 | +0
+   65 |               18 |            18 | +0
+   70 |               18 |            17 | -1
+   75 |               17 |            17 | +0
+   80 |               17 |            17 | +0
+   85 |               17 |            17 | +0
+   90 |               16 |            16 | +0
+
+max |error| = 1 floor(s), mean |error| = 0.16 floor(s), across 19 orientations
+H3 CONFIRMED: predicted floor count matches simulation within 1 floor at every tested orientation.
+
+Wrote orientation_yield_theory_result.json

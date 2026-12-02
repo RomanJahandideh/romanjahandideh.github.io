@@ -1,0 +1,286 @@
+{
+  "candidates": [
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.1429,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 0,
+      "material": "concrete",
+      "floor_count": 18,
+      "gfa_m2": 25607.9
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 0,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25607.9
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.2143,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 0,
+      "material": "steel",
+      "floor_count": 18,
+      "gfa_m2": 25607.9
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.1429,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 15,
+      "material": "concrete",
+      "floor_count": 18,
+      "gfa_m2": 25612.5
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 15,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25612.5
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.2143,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 15,
+      "material": "steel",
+      "floor_count": 18,
+      "gfa_m2": 25612.5
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.1429,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 30,
+      "material": "concrete",
+      "floor_count": 18,
+      "gfa_m2": 25612.4
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 30,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25612.4
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.2143,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 30,
+      "material": "steel",
+      "floor_count": 18,
+      "gfa_m2": 25612.4
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.1429,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 45,
+      "material": "concrete",
+      "floor_count": 18,
+      "gfa_m2": 25612.3
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 45,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25612.3
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.2143,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 45,
+      "material": "steel",
+      "floor_count": 18,
+      "gfa_m2": 25612.3
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.1429,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 60,
+      "material": "concrete",
+      "floor_count": 18,
+      "gfa_m2": 25611.2
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 60,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25611.2
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.2143,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 60,
+      "material": "steel",
+      "floor_count": 18,
+      "gfa_m2": 25611.2
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.1429,
+      "wind_score": 0.8264,
+      "yield_score": 0.3778,
+      "rotation_deg": 75,
+      "material": "concrete",
+      "floor_count": 17,
+      "gfa_m2": 25611.3
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8264,
+      "yield_score": 0.3778,
+      "rotation_deg": 75,
+      "material": "mass_timber",
+      "floor_count": 17,
+      "gfa_m2": 25611.3
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.2143,
+      "wind_score": 0.8264,
+      "yield_score": 0.3778,
+      "rotation_deg": 75,
+      "material": "steel",
+      "floor_count": 17,
+      "gfa_m2": 25611.3
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.1429,
+      "wind_score": 0.8366,
+      "yield_score": 0.3556,
+      "rotation_deg": 90,
+      "material": "concrete",
+      "floor_count": 16,
+      "gfa_m2": 25627.7
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8366,
+      "yield_score": 0.3556,
+      "rotation_deg": 90,
+      "material": "mass_timber",
+      "floor_count": 16,
+      "gfa_m2": 25627.7
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.2143,
+      "wind_score": 0.8366,
+      "yield_score": 0.3556,
+      "rotation_deg": 90,
+      "material": "steel",
+      "floor_count": 16,
+      "gfa_m2": 25627.7
+    }
+  ],
+  "pareto_front": [
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 0,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25607.9
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 15,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25612.5
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 30,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25612.4
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 45,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25612.3
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8162,
+      "yield_score": 0.4,
+      "rotation_deg": 60,
+      "material": "mass_timber",
+      "floor_count": 18,
+      "gfa_m2": 25611.2
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8264,
+      "yield_score": 0.3778,
+      "rotation_deg": 75,
+      "material": "mass_timber",
+      "floor_count": 17,
+      "gfa_m2": 25611.3
+    },
+    {
+      "solar_score": 0.8889,
+      "carbon_score": 0.5,
+      "wind_score": 0.8366,
+      "yield_score": 0.3556,
+      "rotation_deg": 90,
+      "material": "mass_timber",
+      "floor_count": 16,
+      "gfa_m2": 25627.7
+    }
+  ]
+}
